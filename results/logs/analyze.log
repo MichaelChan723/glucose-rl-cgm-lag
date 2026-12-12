@@ -1,0 +1,97 @@
+       tir_normal         tir_blind         sens_pm30       
+             mean     std      mean     std      mean    std
+policy                                                      
+lstm       82.952  10.363    82.413  10.292     0.006  0.003
+mlp        83.425  13.949    82.672  13.102     0.039  0.024
+stack      74.511  13.378    72.619  14.057     0.037  0.024
+policy  lag  tir_70_180_mean  tir_70_180_ci95  tbr_70_mean  tbr_70_ci95  terminated_early_mean
+  lstm    0            84.47            14.33         0.86         2.11                    0.0
+  lstm    5            78.90            10.90         5.62        14.01                    5.0
+  lstm   10            83.79            14.79         0.58         1.35                    0.0
+  lstm   15            84.64            14.16         0.69         1.62                    0.0
+   mlp    0            82.82            16.62         0.14         0.39                    0.0
+   mlp    5            84.37            13.62         0.22         0.47                    0.0
+   mlp   10            87.54             6.94         0.58         0.86                    0.0
+   mlp   15            78.98            29.01         0.32         0.63                    0.0
+ stack    0            77.80            16.76         0.33         0.92                    0.0
+ stack    5            73.07            17.82         2.72         7.55                    5.0
+ stack   10            73.14            18.59         0.17         0.46                    0.0
+ stack   15            74.04            18.37         0.08         0.23                    0.0
+                      test  estimate    ci95      p
+      H1-style trend [mlp]   -0.1671  0.6101 0.6875
+          Lag effect [mlp]       NaN     NaN 0.4734
+  TIR drop 0->15 min [mlp]    3.8403 12.9960    NaN
+    H1-style trend [stack]   -0.2242  0.4803 0.1562
+        Lag effect [stack]       NaN     NaN 0.9893
+TIR drop 0->15 min [stack]    3.7604  8.5748    NaN
+     H1-style trend [lstm]    0.1080  0.2921 0.6875
+         Lag effect [lstm]       NaN     NaN 0.7819
+ TIR drop 0->15 min [lstm]   -0.1701  1.1494    NaN
+              H2 criterion   -0.0443     NaN    NaN
+      stack - lstm @ lag 0   -6.6736 18.3937 0.4258
+      stack - lstm @ lag 5   -5.8338 17.9988 0.4649
+     stack - lstm @ lag 10  -10.6528 19.9091 0.2501
+     stack - lstm @ lag 15  -10.6042 19.4818 0.2422
+        mlp - lstm @ lag 0   -1.6562 18.2992 0.8394
+        mlp - lstm @ lag 5    5.4709 14.6122 0.4105
+       mlp - lstm @ lag 10    3.7465 14.5998 0.5492
+       mlp - lstm @ lag 15   -5.6667 28.6845 0.6438
+       mlp - stack @ lag 0    5.0174 19.6077 0.5714
+       mlp - stack @ lag 5   11.3048 18.8578 0.2018
+      mlp - stack @ lag 10   14.3993 18.2743 0.0990
+      mlp - stack @ lag 15    4.9375 29.4516 0.7020
+ condition  n_seeds  final_return_mean  final_return_ci95  final_return_sd
+  full_ppo        5             -206.9               96.3             77.6
+ novel_ppo        5            -1074.5              227.0            182.8
+novel_lstm        5             -327.5              207.8            167.3
+===== notime follow-up: 45 runs =====
+policy  lag  n_seeds  tir_70_180_mean  tir_70_180_ci95  tbr_70_mean  terminated_early_mean
+  lstm    0        5            72.19            28.67         0.00                    0.0
+  lstm   15        5            72.57            29.63         0.00                    0.0
+  lstm   30        5            72.21            29.46         0.00                    0.0
+   mlp    0        5            80.01            24.07         2.82                    0.0
+   mlp   15        5            79.28            21.35         4.08                    0.0
+   mlp   30        5            82.75            25.17         4.68                    5.0
+ stack    0        5            85.60            16.55         0.00                    0.0
+ stack   15        5            85.22            15.39         0.00                    0.0
+ stack   30        5            87.84            10.25         0.00                    0.0
+                      test  estimate    ci95      p
+      H1-style trend [mlp]    0.0913  0.6692 0.6875
+          Lag effect [mlp]       NaN     NaN 0.5488
+  TIR drop 0->30 min [mlp]   -2.7394 20.0761    NaN
+    H1-style trend [stack]    0.0747  0.3159 0.6875
+        Lag effect [stack]       NaN     NaN 0.8187
+TIR drop 0->30 min [stack]   -2.2396  9.4771    NaN
+     H1-style trend [lstm]    0.0007  0.0456 0.5938
+         Lag effect [lstm]       NaN     NaN 0.4493
+ TIR drop 0->30 min [lstm]   -0.0208  1.3683    NaN
+              H2 criterion       NaN     NaN    NaN
+      stack - lstm @ lag 0   13.4097 28.7404 0.3012
+     stack - lstm @ lag 15   12.6424 29.4067 0.3335
+     stack - lstm @ lag 30   15.6285 28.9586 0.2234
+        mlp - lstm @ lag 0    7.8194 31.2562 0.5784
+       mlp - lstm @ lag 15    6.7049 30.8674 0.6253
+       mlp - lstm @ lag 30   10.5380 32.3202 0.4724
+       mlp - stack @ lag 0   -5.5903 24.8168 0.6115
+      mlp - stack @ lag 15   -5.9375 22.2481 0.5503
+      mlp - stack @ lag 30   -5.0904 24.7533 0.6241
+       tir_normal         tir_blind         sens_pm30       
+             mean     std      mean     std      mean    std
+policy                                                      
+lstm       72.323  21.814    71.858  22.163     0.005  0.003
+mlp        80.677  17.656    73.973  18.821     0.087  0.073
+stack      86.216  10.751    82.752  11.454     0.128  0.042
+           tir_normal                  ... sens_pm30              
+                 mean     std     max  ...      mean    std    max
+policy lag                             ...                        
+lstm   0       72.188  23.090  98.455  ...     0.005  0.003  0.010
+       15      72.573  23.859  98.594  ...     0.005  0.003  0.008
+       30      72.208  23.726  98.906  ...     0.004  0.003  0.007
+mlp    0       80.007  19.388  98.368  ...     0.105  0.093  0.196
+       15      79.278  17.198  98.073  ...     0.084  0.077  0.150
+       30      82.746  20.273  98.542  ...     0.073  0.059  0.127
+stack  0       85.597  13.332  95.747  ...     0.138  0.058  0.197
+       15      85.215  12.393  97.292  ...     0.122  0.036  0.171
+       30      87.837   8.257  99.340  ...     0.123  0.035  0.159
+
+[9 rows x 12 columns]

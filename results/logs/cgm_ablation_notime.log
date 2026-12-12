@@ -1,0 +1,71 @@
+45 runs
+Gym has been unmaintained since 2022 and does not support NumPy 2.0 amongst other critical functionality.
+Please upgrade to Gymnasium, the maintained drop-in replacement of Gym, or contact the authors of your software and request that they upgrade.
+Users of this version of Gym should be able to simply replace 'import gym' with 'import gymnasium as gym' in the vast majority of cases.
+See the migration guide at https://gymnasium.farama.org/introduction/migration_guide/ for additional information.
+Gym has been unmaintained since 2022 and does not support NumPy 2.0 amongst other critical functionality.
+Please upgrade to Gymnasium, the maintained drop-in replacement of Gym, or contact the authors of your software and request that they upgrade.
+Users of this version of Gym should be able to simply replace 'import gym' with 'import gymnasium as gym' in the vast majority of cases.
+See the migration guide at https://gymnasium.farama.org/introduction/migration_guide/ for additional information.
+Gym has been unmaintained since 2022 and does not support NumPy 2.0 amongst other critical functionality.
+Please upgrade to Gymnasium, the maintained drop-in replacement of Gym, or contact the authors of your software and request that they upgrade.
+Users of this version of Gym should be able to simply replace 'import gym' with 'import gymnasium as gym' in the vast majority of cases.
+See the migration guide at https://gymnasium.farama.org/introduction/migration_guide/ for additional information.
+Gym has been unmaintained since 2022 and does not support NumPy 2.0 amongst other critical functionality.
+Please upgrade to Gymnasium, the maintained drop-in replacement of Gym, or contact the authors of your software and request that they upgrade.
+Users of this version of Gym should be able to simply replace 'import gym' with 'import gymnasium as gym' in the vast majority of cases.
+See the migration guide at https://gymnasium.farama.org/introduction/migration_guide/ for additional information.
+Gym has been unmaintained since 2022 and does not support NumPy 2.0 amongst other critical functionality.
+Please upgrade to Gymnasium, the maintained drop-in replacement of Gym, or contact the authors of your software and request that they upgrade.
+Users of this version of Gym should be able to simply replace 'import gym' with 'import gymnasium as gym' in the vast majority of cases.
+See the migration guide at https://gymnasium.farama.org/introduction/migration_guide/ for additional information.
+Gym has been unmaintained since 2022 and does not support NumPy 2.0 amongst other critical functionality.
+Please upgrade to Gymnasium, the maintained drop-in replacement of Gym, or contact the authors of your software and request that they upgrade.
+Users of this version of Gym should be able to simply replace 'import gym' with 'import gymnasium as gym' in the vast majority of cases.
+See the migration guide at https://gymnasium.farama.org/introduction/migration_guide/ for additional information.
+{'policy': 'lstm', 'lag': 0, 'seed': 3, 'tir_normal': 47.69097222222222, 'tbr70_normal': 0.0, 'tir_blind': 47.11805555555556, 'tbr70_blind': 0.0, 'sens_pm30': 0.003621502637138797}
+{'policy': 'lstm', 'lag': 0, 'seed': 2, 'tir_normal': 50.97222222222222, 'tbr70_normal': 0.0, 'tir_blind': 50.45138888888889, 'tbr70_blind': 0.0, 'sens_pm30': 0.003925717865220375}
+{'policy': 'lstm', 'lag': 0, 'seed': 1, 'tir_normal': 91.99652777777779, 'tbr70_normal': 0.0, 'tir_blind': 92.79513888888889, 'tbr70_blind': 0.0, 'sens_pm30': 0.0068805115472059695}
+{'policy': 'lstm', 'lag': 15, 'seed': 0, 'tir_normal': 70.60763888888889, 'tbr70_normal': 0.0, 'tir_blind': 68.9236111111111, 'tbr70_blind': 0.0, 'sens_pm30': 0.008208043035523992}
+{'policy': 'lstm', 'lag': 0, 'seed': 0, 'tir_normal': 71.82291666666666, 'tbr70_normal': 0.0, 'tir_blind': 69.61805555555556, 'tbr70_blind': 0.0, 'sens_pm30': 0.010371239771201444}
+{'policy': 'lstm', 'lag': 0, 'seed': 4, 'tir_normal': 98.45486111111111, 'tbr70_normal': 0.0, 'tir_blind': 98.45486111111111, 'tbr70_blind': 0.0, 'sens_pm30': 0.0019484680068368712}
+{'policy': 'lstm', 'lag': 15, 'seed': 2, 'tir_normal': 51.09375000000001, 'tbr70_normal': 0.0, 'tir_blind': 50.45138888888889, 'tbr70_blind': 0.0, 'sens_pm30': 0.004636307298723195}
+{'policy': 'lstm', 'lag': 15, 'seed': 3, 'tir_normal': 47.49999999999999, 'tbr70_normal': 0.0, 'tir_blind': 47.15277777777778, 'tbr70_blind': 0.0, 'sens_pm30': 0.002134985961796095}
+{'policy': 'lstm', 'lag': 15, 'seed': 1, 'tir_normal': 95.06944444444443, 'tbr70_normal': 0.0, 'tir_blind': 95.59027777777777, 'tbr70_blind': 0.0, 'sens_pm30': 0.006694469709893585}
+{'policy': 'lstm', 'lag': 15, 'seed': 4, 'tir_normal': 98.59375, 'tbr70_normal': 0.0, 'tir_blind': 98.59375, 'tbr70_blind': 0.0, 'sens_pm30': 0.0013672577268961403}
+{'policy': 'lstm', 'lag': 30, 'seed': 0, 'tir_normal': 70.43402777777779, 'tbr70_normal': 0.0, 'tir_blind': 68.95833333333333, 'tbr70_blind': 0.0, 'sens_pm30': 0.007463520591287912}
+{'policy': 'lstm', 'lag': 30, 'seed': 1, 'tir_normal': 93.59375, 'tbr70_normal': 0.0, 'tir_blind': 93.66319444444444, 'tbr70_blind': 0.0, 'sens_pm30': 0.006299159910930838}
+{'policy': 'lstm', 'lag': 30, 'seed': 2, 'tir_normal': 50.798611111111114, 'tbr70_normal': 0.0, 'tir_blind': 50.08680555555556, 'tbr70_blind': 0.0, 'sens_pm30': 0.004793000475425894}
+{'policy': 'mlp', 'lag': 0, 'seed': 2, 'tir_normal': 51.979166666666664, 'tbr70_normal': 0.0, 'tir_blind': 51.70138888888889, 'tbr70_blind': 0.0, 'sens_pm30': 0.007293633488653642}
+{'policy': 'mlp', 'lag': 0, 'seed': 0, 'tir_normal': 91.28472222222223, 'tbr70_normal': 4.513888888888888, 'tir_blind': 70.01736111111111, 'tbr70_blind': 29.739583333333336, 'sens_pm30': 0.19574891877386513}
+{'policy': 'lstm', 'lag': 30, 'seed': 3, 'tir_normal': 47.30902777777778, 'tbr70_normal': 0.0, 'tir_blind': 47.11805555555556, 'tbr70_blind': 0.0, 'sens_pm30': 0.0007683135517355469}
+{'policy': 'mlp', 'lag': 0, 'seed': 1, 'tir_normal': 67.96875, 'tbr70_normal': 0.0, 'tir_blind': 67.86458333333333, 'tbr70_blind': 0.0, 'sens_pm30': 0.00072884056587807}
+{'policy': 'lstm', 'lag': 30, 'seed': 4, 'tir_normal': 98.90625, 'tbr70_normal': 0.0, 'tir_blind': 98.88888888888889, 'tbr70_blind': 0.0, 'sens_pm30': 0.0017192669600869217}
+{'policy': 'mlp', 'lag': 0, 'seed': 3, 'tir_normal': 90.43402777777777, 'tbr70_normal': 9.565972222222223, 'tir_blind': 61.88074691757441, 'tbr70_blind': 38.119253082425594, 'sens_pm30': 0.15179506581852265}
+{'policy': 'mlp', 'lag': 15, 'seed': 2, 'tir_normal': 51.78819444444444, 'tbr70_normal': 0.0, 'tir_blind': 51.684027777777786, 'tbr70_blind': 0.0, 'sens_pm30': 0.0029107370142204066}
+{'policy': 'mlp', 'lag': 0, 'seed': 4, 'tir_normal': 98.36805555555557, 'tbr70_normal': 0.0, 'tir_blind': 98.52430555555557, 'tbr70_blind': 0.0, 'sens_pm30': 0.1669645364602022}
+{'policy': 'mlp', 'lag': 15, 'seed': 0, 'tir_normal': 80.43402777777777, 'tbr70_normal': 8.159722222222221, 'tir_blind': 64.30555555555556, 'tbr70_blind': 35.15625000000001, 'sens_pm30': 0.15008586952398117}
+{'policy': 'mlp', 'lag': 15, 'seed': 1, 'tir_normal': 78.33333333333334, 'tbr70_normal': 0.0, 'tir_blind': 78.38541666666666, 'tbr70_blind': 0.0, 'sens_pm30': 6.125256380376717e-05}
+{'policy': 'mlp', 'lag': 15, 'seed': 3, 'tir_normal': 87.76041666666667, 'tbr70_normal': 12.239583333333332, 'tir_blind': 53.368055555555564, 'tbr70_blind': 46.631944444444436, 'sens_pm30': 0.122183813127069}
+{'policy': 'mlp', 'lag': 30, 'seed': 0, 'tir_normal': 72.11720827623506, 'tbr70_normal': 23.398914167366037, 'tir_blind': 72.30365731794674, 'tbr70_blind': 27.696342682053267, 'sens_pm30': 0.12342542843996651}
+{'policy': 'mlp', 'lag': 15, 'seed': 4, 'tir_normal': 98.07291666666667, 'tbr70_normal': 0.0, 'tir_blind': 98.24652777777777, 'tbr70_blind': 0.0, 'sens_pm30': 0.14700839547893135}
+{'policy': 'mlp', 'lag': 30, 'seed': 2, 'tir_normal': 51.996527777777786, 'tbr70_normal': 0.0, 'tir_blind': 51.770833333333336, 'tbr70_blind': 0.0, 'sens_pm30': 0.0070498778943955485}
+{'policy': 'mlp', 'lag': 30, 'seed': 1, 'tir_normal': 93.45486111111111, 'tbr70_normal': 0.0, 'tir_blind': 93.1597222222222, 'tbr70_blind': 0.0, 'sens_pm30': 0.013074299747434756}
+{'policy': 'mlp', 'lag': 30, 'seed': 3, 'tir_normal': 98.54166666666666, 'tbr70_normal': 0.0, 'tir_blind': 98.71527777777779, 'tbr70_blind': 0.0, 'sens_pm30': 0.09326186512201579}
+{'policy': 'mlp', 'lag': 30, 'seed': 4, 'tir_normal': 97.62152777777779, 'tbr70_normal': 0.0, 'tir_blind': 97.67361111111111, 'tbr70_blind': 0.0, 'sens_pm30': 0.12734166110539163}
+{'policy': 'stack', 'lag': 0, 'seed': 0, 'tir_normal': 63.29861111111111, 'tbr70_normal': 0.0, 'tir_blind': 59.54861111111111, 'tbr70_blind': 0.0, 'sens_pm30': 0.07941502386238426}
+{'policy': 'stack', 'lag': 0, 'seed': 1, 'tir_normal': 95.74652777777779, 'tbr70_normal': 0.0, 'tir_blind': 93.10763888888889, 'tbr70_blind': 0.0, 'sens_pm30': 0.08104898435736282}
+{'policy': 'stack', 'lag': 0, 'seed': 2, 'tir_normal': 83.94097222222223, 'tbr70_normal': 0.0, 'tir_blind': 78.90625, 'tbr70_blind': 0.0, 'sens_pm30': 0.13687507073239732}
+{'policy': 'stack', 'lag': 0, 'seed': 3, 'tir_normal': 89.98263888888889, 'tbr70_normal': 0.0, 'tir_blind': 83.24652777777777, 'tbr70_blind': 0.0, 'sens_pm30': 0.19711549505987527}
+{'policy': 'stack', 'lag': 0, 'seed': 4, 'tir_normal': 95.0173611111111, 'tbr70_normal': 0.0, 'tir_blind': 90.64236111111111, 'tbr70_blind': 0.0, 'sens_pm30': 0.19691714964153814}
+{'policy': 'stack', 'lag': 15, 'seed': 0, 'tir_normal': 65.13888888888889, 'tbr70_normal': 0.0, 'tir_blind': 59.67013888888888, 'tbr70_blind': 0.0, 'sens_pm30': 0.09183804309044111}
+{'policy': 'stack', 'lag': 15, 'seed': 1, 'tir_normal': 97.29166666666666, 'tbr70_normal': 0.0, 'tir_blind': 97.20486111111111, 'tbr70_blind': 0.0, 'sens_pm30': 0.08298344925860875}
+{'policy': 'stack', 'lag': 15, 'seed': 2, 'tir_normal': 82.93402777777779, 'tbr70_normal': 0.0, 'tir_blind': 78.64583333333334, 'tbr70_blind': 0.0, 'sens_pm30': 0.12304474159399333}
+{'policy': 'stack', 'lag': 15, 'seed': 3, 'tir_normal': 88.43749999999999, 'tbr70_normal': 0.0, 'tir_blind': 84.28819444444444, 'tbr70_blind': 0.0, 'sens_pm30': 0.1437460701784908}
+{'policy': 'stack', 'lag': 30, 'seed': 0, 'tir_normal': 78.33333333333333, 'tbr70_normal': 0.0, 'tir_blind': 80.48611111111111, 'tbr70_blind': 0.0, 'sens_pm30': 0.08255588949784093}
+{'policy': 'stack', 'lag': 15, 'seed': 4, 'tir_normal': 92.27430555555554, 'tbr70_normal': 0.0, 'tir_blind': 87.82986111111111, 'tbr70_blind': 0.0, 'sens_pm30': 0.17077386101575232}
+{'policy': 'stack', 'lag': 30, 'seed': 1, 'tir_normal': 99.34027777777779, 'tbr70_normal': 0.0, 'tir_blind': 99.11458333333333, 'tbr70_blind': 0.0, 'sens_pm30': 0.0927512934855056}
+{'policy': 'stack', 'lag': 30, 'seed': 2, 'tir_normal': 82.10069444444444, 'tbr70_normal': 0.0, 'tir_blind': 77.86458333333334, 'tbr70_blind': 0.0, 'sens_pm30': 0.12579525920074147}
+{'policy': 'stack', 'lag': 30, 'seed': 3, 'tir_normal': 87.44791666666666, 'tbr70_normal': 0.0, 'tir_blind': 82.46527777777777, 'tbr70_blind': 0.0, 'sens_pm30': 0.15758554784083068}
+{'policy': 'stack', 'lag': 30, 'seed': 4, 'tir_normal': 91.96180555555554, 'tbr70_normal': 0.0, 'tir_blind': 88.26388888888889, 'tbr70_blind': 0.0, 'sens_pm30': 0.15857854221281337}
+wrote C:\Reinforcement learning course work\results\processed\cgm_ablation_notime.csv

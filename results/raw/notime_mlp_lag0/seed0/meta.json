@@ -1,0 +1,15 @@
+{
+  "run_id": "notime_mlp_lag0_s0_f5c6d004",
+  "started_unix": 1795697360.8061612,
+  "train_seconds": 2693.6734640598297,
+  "policy_params": 8835,
+  "python": "3.12.7",
+  "platform": "Windows-11-10.0.26200-SP0",
+  "cpu": "AMD64 Family 25 Model 68 Stepping 1, AuthenticAMD",
+  "cpu_count": 16,
+  "torch": "2.15.0+cpu",
+  "stable_baselines3": "2.9.2",
+  "sb3_contrib": "2.9.2",
+  "gymnasium": "1.4.0",
+  "simglucose": "0.2.11"
+}

@@ -1,0 +1,30 @@
+run=pilot_mlp_lag0 seed=0 algo=ppo frame_stack=1 lag=0min params=9091 steps=300000
+[eval] t=       0  TIR= 59.5%  TBR70= 0.0%  early_term=0.00
+[eval] t=   25008  TIR= 70.3%  TBR70= 0.0%  early_term=0.00
+[eval] t=   50004  TIR= 77.0%  TBR70= 0.0%  early_term=0.00
+[eval] t=   75000  TIR= 76.7%  TBR70= 0.0%  early_term=0.00
+[eval] t=  100008  TIR= 77.6%  TBR70= 0.0%  early_term=0.00
+[eval] t=  125004  TIR= 74.5%  TBR70= 0.0%  early_term=0.00
+[eval] t=  150000  TIR= 73.3%  TBR70= 0.0%  early_term=0.00
+[eval] t=  175008  TIR= 74.2%  TBR70= 0.0%  early_term=0.00
+[eval] t=  200004  TIR= 73.3%  TBR70= 0.0%  early_term=0.00
+[eval] t=  225000  TIR= 75.8%  TBR70= 0.0%  early_term=0.00
+[eval] t=  250008  TIR= 91.2%  TBR70= 0.0%  early_term=0.00
+[eval] t=  275004  TIR= 89.0%  TBR70= 0.0%  early_term=0.00
+[eval] t=  300000  TIR= 66.3%  TBR70= 0.0%  early_term=0.00
+done in 8.6 min | final TIR=82.6%  TBR70=0.0%  TAR180=17.4%  early_term=0.00
+run=pilot_lstm_lag0 seed=0 algo=recurrent_ppo frame_stack=1 lag=0min params=14083 steps=300000
+[eval] t=       0  TIR= 60.0%  TBR70= 0.0%  early_term=0.00
+[eval] t=   25008  TIR= 59.6%  TBR70= 0.0%  early_term=0.00
+[eval] t=   50004  TIR= 57.7%  TBR70= 0.0%  early_term=0.00
+[eval] t=   75000  TIR= 60.6%  TBR70= 0.0%  early_term=0.00
+[eval] t=  100008  TIR= 74.0%  TBR70= 0.0%  early_term=0.00
+[eval] t=  125004  TIR= 58.8%  TBR70= 0.0%  early_term=0.00
+[eval] t=  150000  TIR= 52.2%  TBR70= 0.0%  early_term=0.00
+[eval] t=  175008  TIR= 70.8%  TBR70= 0.0%  early_term=0.00
+[eval] t=  200004  TIR= 73.2%  TBR70= 0.0%  early_term=0.00
+[eval] t=  225000  TIR= 66.0%  TBR70= 0.0%  early_term=0.00
+[eval] t=  250008  TIR= 56.2%  TBR70= 0.0%  early_term=0.00
+[eval] t=  275004  TIR= 88.9%  TBR70= 0.0%  early_term=0.00
+[eval] t=  300000  TIR= 84.9%  TBR70= 0.0%  early_term=0.00
+done in 44.5 min | final TIR=92.9%  TBR70=0.4%  TAR180=6.7%  early_term=0.00

@@ -1,0 +1,22 @@
+# Record of the settings hard-coded in scripts/repro_pendulum_novel.py (checked by tests/test_pendulum_configs.py).
+# Source: Pendulum-v1 in rl_zoo3 2.9.2 hyperparams/ppo.yml
+name: full_ppo
+env: Pendulum-v1
+algo: PPO
+policy: MlpPolicy
+mask_velocity: false
+normalize: false
+total_timesteps: 100000
+n_envs: 4
+seeds: [0, 1, 2, 3, 4]
+eval: {every_steps: 10000, episodes: 10, deterministic: true}
+hyperparams:
+  n_steps: 1024
+  gae_lambda: 0.95
+  gamma: 0.9
+  n_epochs: 10
+  ent_coef: 0.0
+  learning_rate: 0.001
+  clip_range: 0.2
+  use_sde: true
+  sde_sample_freq: 4

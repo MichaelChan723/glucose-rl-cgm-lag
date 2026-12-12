@@ -1,0 +1,19 @@
+.venv/
+__pycache__/
+*.egg-info/
+*.pyc
+.pytest_cache/
+
+# large / regenerable artefacts (link from README instead)
+results/raw/**/model.zip
+results/raw/**/tb/
+results/smoke/
+
+# keep the paper out of the public repo until marked (brief §10)
+paper/
+*.pdf
+!figures/*.pdf
+!results/figures/*.pdf
+
+# built submission archives
+submission/

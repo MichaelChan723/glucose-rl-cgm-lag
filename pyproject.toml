@@ -1,0 +1,16 @@
+[build-system]
+requires = ["setuptools>=64,<81"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "glucose_rl"
+version = "0.1.0"
+description = "Memory vs CGM lag in RL basal-insulin control (BIOE70077 coursework)"
+requires-python = ">=3.11"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+filterwarnings = ["ignore::DeprecationWarning", "ignore::UserWarning"]

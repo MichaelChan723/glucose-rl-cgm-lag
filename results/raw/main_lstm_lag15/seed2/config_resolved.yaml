@@ -1,0 +1,42 @@
+run_name: main_lstm_lag15
+algo: recurrent_ppo
+frame_stack: 1
+policy_kwargs:
+  lstm_hidden_size: 32
+  n_lstm_layers: 1
+  enable_critic_lstm: true
+  net_arch:
+    pi:
+    - 64
+    vf:
+    - 64
+n_envs: 12
+total_timesteps: 300000
+env:
+  patient_name: adolescent#001
+  sensor_name: GuardianRT
+  episode_hours: 24
+  max_basal_mult: 5.0
+  include_time: true
+  bg_low_term: 40.0
+  bg_high_term: 600.0
+  termination_penalty: 0.0
+  extra_noise_std_mgdl: 0.0
+  cgm_lag_minutes: 15
+ppo:
+  n_steps: 288
+  batch_size: 576
+  n_epochs: 10
+  learning_rate: 0.0003
+  gamma: 0.99
+  gae_lambda: 0.95
+  clip_range: 0.2
+  ent_coef: 0.0
+  vf_coef: 0.5
+  max_grad_norm: 0.5
+eval:
+  seed: 100000
+  curve_days: 10
+  final_days: 20
+  every_steps: 25000
+seed: 2

@@ -1,0 +1,20 @@
+test,quantity,estimate,ci95,stat,p,method
+H1-style trend [mlp],"TIR slope vs lag (pp per min), per seed",0.09131379591564279,0.6692022842755015,9.0,0.6875,"one-sided Wilcoxon signed-rank (slope < 0), n=5"
+Lag effect [mlp],Friedman across 3 lags,,,1.2000000000000028,0.5488116360940257,"Friedman, blocks = seeds"
+TIR drop 0->30 min [mlp],"TIR(0) - TIR(30) (pp), paired by seed",-2.7394138774692336,20.076068528265054,,,t-interval
+H1-style trend [stack],"TIR slope vs lag (pp per min), per seed",0.0746527777777792,0.31590467742445055,9.0,0.6875,"one-sided Wilcoxon signed-rank (slope < 0), n=5"
+Lag effect [stack],Friedman across 3 lags,,,0.4000000000000057,0.8187307530779795,"Friedman, blocks = seeds"
+TIR drop 0->30 min [stack],"TIR(0) - TIR(30) (pp), paired by seed",-2.23958333333333,9.477140322733531,,,t-interval
+H1-style trend [lstm],"TIR slope vs lag (pp per min), per seed",0.000694444444445512,0.04561101779815242,8.0,0.59375,"one-sided Wilcoxon signed-rank (slope < 0), n=5"
+Lag effect [lstm],Friedman across 3 lags,,,1.6000000000000014,0.44932896411722134,"Friedman, blocks = seeds"
+TIR drop 0->30 min [lstm],"TIR(0) - TIR(30) (pp), paired by seed",-0.020833333333335702,1.3683305339445713,,,t-interval
+H2 criterion,mean drop LSTM / mean drop MLP,,,-2.7394138774692336,,undefined (NaN) when the MLP drop <= 0; stat column = MLP drop (pp)
+stack - lstm @ lag 0,difference in mean TIR (pp),13.409722222222214,28.740365049280015,1.124601756774865,0.3011585710490345,Welch t-test (Mann-Whitney p=0.548)
+stack - lstm @ lag 15,difference in mean TIR (pp),12.642361111111114,29.406743703151083,1.0514579061051021,0.333464351865569,Welch t-test (Mann-Whitney p=0.690)
+stack - lstm @ lag 30,difference in mean TIR (pp),15.6284722222222,28.95864212723437,1.3911002715228495,0.22342631096688356,Welch t-test (Mann-Whitney p=0.421)
+mlp - lstm @ lag 0,difference in mean TIR (pp),7.819444444444429,31.25618926479527,0.5799193791726923,0.5783975241361149,Welch t-test (Mann-Whitney p=0.841)
+mlp - lstm @ lag 15,difference in mean TIR (pp),6.7048611111111285,30.867357702768825,0.5097490636896375,0.6253282869006893,Welch t-test (Mann-Whitney p=0.690)
+mlp - lstm @ lag 30,difference in mean TIR (pp),10.538024988580332,32.32015460812042,0.7550716431712441,0.4723592151125228,Welch t-test (Mann-Whitney p=0.548)
+mlp - stack @ lag 0,difference in mean TIR (pp),-5.590277777777786,24.816797698795206,-0.5312680636607195,0.6114606707483944,Welch t-test (Mann-Whitney p=1.000)
+mlp - stack @ lag 15,difference in mean TIR (pp),-5.937499999999986,22.24807589071436,-0.6263137324036163,0.5502569262627142,Welch t-test (Mann-Whitney p=0.548)
+mlp - stack @ lag 30,difference in mean TIR (pp),-5.090447233641868,24.753286745756334,-0.5199912216803744,0.6240878559741976,Welch t-test (Mann-Whitney p=1.000)

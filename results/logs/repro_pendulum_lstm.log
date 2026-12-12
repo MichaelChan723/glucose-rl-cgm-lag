@@ -1,0 +1,45 @@
+novel_lstm seed=0 already done, skipping
+novel_lstm seed=1 t=     0 return= -1439.2 ±  289.6
+novel_lstm seed=1 t= 10000 return= -1334.6 ±  292.1
+novel_lstm seed=1 t= 20000 return=  -756.3 ±  116.2
+novel_lstm seed=1 t= 30000 return=  -339.6 ±  192.4
+novel_lstm seed=1 t= 40000 return=  -284.8 ±  127.9
+novel_lstm seed=1 t= 50000 return=  -269.5 ±  106.2
+novel_lstm seed=1 t= 60000 return=  -328.3 ±  153.9
+novel_lstm seed=1 t= 70000 return=  -511.6 ±  401.9
+novel_lstm seed=1 t= 80000 return=  -405.3 ±  387.9
+novel_lstm seed=1 t= 90000 return=  -317.7 ±  176.7
+novel_lstm seed=1 t=100000 return=  -608.9 ±  280.3
+novel_lstm seed=2 t=     0 return= -1089.2 ±  266.6
+novel_lstm seed=2 t= 10000 return= -1209.1 ±   72.7
+novel_lstm seed=2 t= 20000 return=  -737.5 ±  100.9
+novel_lstm seed=2 t= 30000 return=  -115.4 ±   88.2
+novel_lstm seed=2 t= 40000 return=  -234.6 ±  286.6
+novel_lstm seed=2 t= 50000 return=  -100.6 ±   74.3
+novel_lstm seed=2 t= 60000 return=  -140.8 ±  121.4
+novel_lstm seed=2 t= 70000 return=  -103.2 ±   77.5
+novel_lstm seed=2 t= 80000 return=  -117.0 ±   90.5
+novel_lstm seed=2 t= 90000 return=  -117.4 ±   90.5
+novel_lstm seed=2 t=100000 return=  -323.8 ±  431.2
+novel_lstm seed=3 t=     0 return= -1267.5 ±  344.2
+novel_lstm seed=3 t= 10000 return= -1327.4 ±  149.5
+novel_lstm seed=3 t= 20000 return= -1091.3 ±  115.9
+novel_lstm seed=3 t= 30000 return=  -861.9 ±   82.4
+novel_lstm seed=3 t= 40000 return=  -764.6 ±   98.9
+novel_lstm seed=3 t= 50000 return=  -572.1 ±  168.8
+novel_lstm seed=3 t= 60000 return=  -259.3 ±  138.3
+novel_lstm seed=3 t= 70000 return=  -196.7 ±  114.9
+novel_lstm seed=3 t= 80000 return=  -297.9 ±  189.5
+novel_lstm seed=3 t= 90000 return=  -253.8 ±  167.8
+novel_lstm seed=3 t=100000 return=  -262.1 ±  163.8
+novel_lstm seed=4 t=     0 return= -1069.0 ±  255.4
+novel_lstm seed=4 t= 10000 return= -1150.6 ±   39.0
+novel_lstm seed=4 t= 20000 return=  -731.5 ±   96.1
+novel_lstm seed=4 t= 30000 return=  -675.9 ±  131.8
+novel_lstm seed=4 t= 40000 return=  -160.0 ±  134.3
+novel_lstm seed=4 t= 50000 return=  -205.4 ±  144.4
+novel_lstm seed=4 t= 60000 return=  -141.2 ±   95.0
+novel_lstm seed=4 t= 70000 return=  -192.6 ±  155.2
+novel_lstm seed=4 t= 80000 return=  -170.7 ±  144.9
+novel_lstm seed=4 t= 90000 return=  -180.6 ±  152.4
+novel_lstm seed=4 t=100000 return=  -166.7 ±  145.8

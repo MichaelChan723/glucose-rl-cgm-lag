@@ -1,0 +1,19 @@
+Gym has been unmaintained since 2022 and does not support NumPy 2.0 amongst other critical functionality.
+Please upgrade to Gymnasium, the maintained drop-in replacement of Gym, or contact the authors of your software and request that they upgrade.
+Users of this version of Gym should be able to simply replace 'import gym' with 'import gymnasium as gym' in the vast majority of cases.
+See the migration guide at https://gymnasium.farama.org/introduction/migration_guide/ for additional information.
+run=notime_stack_lag0 seed=4 algo=ppo frame_stack=4 lag=0min params=9603 steps=300000
+[eval] t=       0  TIR= 66.3%  TBR70= 0.0%  early_term=0.00
+[eval] t=   25008  TIR= 85.7%  TBR70= 0.0%  early_term=0.00
+[eval] t=   50004  TIR= 95.5%  TBR70= 0.0%  early_term=0.00
+[eval] t=   75000  TIR= 76.5%  TBR70= 0.0%  early_term=0.00
+[eval] t=  100008  TIR= 66.9%  TBR70= 0.0%  early_term=0.00
+[eval] t=  125004  TIR= 66.5%  TBR70= 0.0%  early_term=0.00
+[eval] t=  150000  TIR= 63.3%  TBR70= 0.0%  early_term=0.00
+[eval] t=  175008  TIR= 56.0%  TBR70= 0.0%  early_term=0.00
+[eval] t=  200004  TIR= 72.8%  TBR70= 0.0%  early_term=0.00
+[eval] t=  225000  TIR= 75.0%  TBR70= 0.0%  early_term=0.00
+[eval] t=  250008  TIR= 94.9%  TBR70= 0.0%  early_term=0.00
+[eval] t=  275004  TIR= 88.7%  TBR70= 0.0%  early_term=0.00
+[eval] t=  300000  TIR= 89.9%  TBR70= 0.0%  early_term=0.00
+done in 42.8 min | final TIR=95.0%  TBR70=0.0%  TAR180=5.0%  early_term=0.00
