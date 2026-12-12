@@ -6,7 +6,7 @@ BIOE70077 Reinforcement Learning for Bioengineers: coursework supplementary code
 > effect, because in this single-patient basal-only task a constant basal rate (1.84 U/h, 99.7% TIR) beats every RL
 > policy and the policies act largely open-loop. See *Results summary* below.
 
-Online repository: https://github.com/TODO/TODO (release `v1.0`, commit _TODO_)
+Online repository: https://github.com/MichaelChan723/glucose-rl-cgm-lag (release `v1.0`, commit _TODO_)
 
 ## What is in this folder
 
