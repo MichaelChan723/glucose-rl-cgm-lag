@@ -6,7 +6,7 @@ BIOE70077 Reinforcement Learning for Bioengineers: coursework supplementary code
 > effect, because in this single-patient basal-only task a constant basal rate (1.84 U/h, 99.7% TIR) beats every RL
 > policy and the policies act largely open-loop. See *Results summary* below.
 
-Online repository: https://github.com/MichaelChan723/glucose-rl-cgm-lag (release `v1.0`)
+Online repository: https://github.com/MichaelChan723/glucose-rl-cgm-lag (release `v1.1`)
 
 ## What is in this folder
 
@@ -21,7 +21,7 @@ Online repository: https://github.com/MichaelChan723/glucose-rl-cgm-lag (release
 
 No dataset is needed: all data come from the simulator, which `pip` installs. Trained models (`model.zip`, 14.5 MB for
 105 glucose runs and 2 pilot runs) are not in the folder. Download:
-<https://github.com/MichaelChan723/glucose-rl-cgm-lag/releases/download/v1.0/trained_models.zip>, then unzip it in this folder; or retrain them with the commands below.
+<https://github.com/MichaelChan723/glucose-rl-cgm-lag/releases/download/v1.1/trained_models.zip>, then unzip it in this folder; or retrain them with the commands below.
 
 ## Coursework task
 
