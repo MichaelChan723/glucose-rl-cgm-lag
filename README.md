@@ -63,6 +63,7 @@ Reproduced result: the published `ppo_lstm-PendulumNoVel-v1` agent, <https://hug
 | `scripts/` | Config generation, training + evaluation, benchmark, Pendulum reproduction, grid runner, analysis. |
 | `scripts/cgm_ablation.py` | Diagnostic: closed-loop CGM-blind evaluation + ±30 mg/dL action-sensitivity probe for every trained policy. |
 | `scripts/fixed_basal_baseline.py` | Non-learning baseline: best constant basal, selected on days 0–19, reported on the 20 test days. |
+| `scripts/multipatient_basal.py` | Same sweep across all ten simulator adolescents (evaluation only): is the constant-rate shortcut specific to our patient? |
 | `tests/` | Unit tests for lag correctness, seeding, reward independence from CGM, fast-patient equivalence. |
 
 ### Why not simglucose's own Gym wrapper?
@@ -126,6 +127,9 @@ python scripts/run_grid.py --config-dir notime --jobs 4 --seeds 0 1 2 3 4
 python scripts/cgm_ablation.py --procs 6                   # Grid A -> results/processed/cgm_ablation.csv
 python scripts/cgm_ablation.py --procs 6 --prefix notime   # Grid B -> cgm_ablation_notime.csv
 python scripts/fixed_basal_baseline.py --procs 6           # -> fixed_basal_sweep.csv, fixed_basal_best.csv
+
+# ten-patient constant-rate check (no trained models needed, ~30 min with 8 processes)
+python scripts/multipatient_basal.py --procs 8             # -> multipatient_basal_{select,test}.csv, table_multipatient.tex
 ```
 
 Use at most 4 parallel jobs with `--vec dummy` on a 16 GB machine: the first attempt (3 jobs × 12
@@ -162,6 +166,7 @@ python scripts/analyze.py      # reads results/raw/**, writes results/processed/
 | CGM diagnostics, Grid B | `figures/fig_cgm_ablation_notime.pdf`, `processed/cgm_ablation_notime_by_lag.csv` |
 | Example day (Grid B, 30 min lag, seed 0) | `figures/fig_traces_lag30_notime.pdf` |
 | Constant-basal baseline | `figures/fig_basal_sweep.pdf`, `processed/fixed_basal_*.csv` |
+| Ten-patient constant-rate table | `processed/table_multipatient.tex`, `multipatient_basal_test.csv` |
 
 `analyze.py` needs no trained models. It reads `results/raw/` plus the saved outputs of the two diagnostic scripts,
 `processed/cgm_ablation*.csv` and `processed/fixed_basal_*.csv`. Trained models are needed only to re-run
@@ -177,10 +182,15 @@ python scripts/analyze.py      # reads results/raw/**, writes results/processed/
   0–15 min); the MLP's CGM sensitivity falls with lag; the LSTM ignores the CGM throughout.
 - **Constant basal 1.84 U/h** (selected on separate days): 99.7% TIR, 0% hypoglycaemia, better than every RL
   condition (means 72–88%).
+- **Ten-patient check** (evaluation only, no retraining): no constant rate out of 41 avoids an early termination
+  for all ten adolescents. The best shared rate reaches 63.0% mean TIR only by causing 23.4% time below 70 mg/dL.
+  Per-patient safe rates average 66.7%. adolescent#001 (99.7%) is an outlier; the other nine average 63.1%.
+  So the constant-rate shortcut is specific to our training patient.
 
 ## Known limitations
 Simulated patients only, not clinical evidence. Fixed (not time-varying) lag. Single patient in the main grid.
-Basal-only control without meal announcement. Reduced training budget compared with published glucose-control work;
+Basal-only control without meal announcement. The ten-patient check is evaluation only, so it shows the
+constant-rate shortcut disappears across patients, not that lag would then matter. Reduced training budget compared with published glucose-control work;
 5-seed learning curves are still noisy at 300k steps, so policies may not be fully converged. Grid B was added
 after Grid A's diagnostics and is exploratory.
 
